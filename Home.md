@@ -7,7 +7,7 @@ This library was written to provide some useful wrappers around common tasks I'v
 
 To get things started, here's a code sample of the usage for a few of the types and extension methods provided:
 
-```
+```C#
 namespace DirectoryHelper.Sample
 {
     using System.DirectoryServices;
