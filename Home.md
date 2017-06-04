@@ -12,7 +12,7 @@ namespace InitiateNorth.DirectoryHelper.Sample
 {
     using System.DirectoryServices;
     using System.Linq;
-    using DirectoryHelper;
+    using InitiateNorth.DirectoryHelper;
 
     /// <summary>
     /// Class demonstrates the sample usage of the DirectoryHelper library.
